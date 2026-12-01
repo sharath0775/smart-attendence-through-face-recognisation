@@ -1,0 +1,6 @@
+# Optional camera passthrough for Linux hosts with /dev/video0:
+#   docker compose -f docker-compose.yml -f docker-compose.camera.yml up -d
+services:
+  backend:
+    devices:
+      - "/dev/video0:/dev/video0"

@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+secrets/
+
+# Frontend
+node_modules/
+dist/
+frontend/dist/
+
+# Student faces & embeddings (keep folder structure)
+data/student_faces/*
+data/embeddings/*
+!data/student_faces/.gitkeep
+!data/embeddings/.gitkeep
+
+# DevOps runtime data (Jenkins, Prometheus, Grafana)
+jenkins_home/
+jenkins_data/
+jenkins-data/
+prometheus_data/
+monitoring/prometheus/data/
+grafana_data/
+monitoring/grafana/data/
+
+# Backup files
+*.bak
+*.backup
+*.orig
+*.tmp
+*~
